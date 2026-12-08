@@ -1,0 +1,27 @@
+name: Bug report
+description: Something renders wrong, doesn't loop, or a tool fails
+labels: [bug]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Scene or tool
+      placeholder: night-train · npm run render · gallery
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Browser / OS / GPU
+      description: The renderer line printed by npm run check is perfect here.
+  - type: textarea
+    id: log
+    attributes:
+      label: Error output
+      render: shell

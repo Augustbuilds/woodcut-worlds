@@ -1,0 +1,36 @@
+name: New plate idea
+description: Propose a scene, or share one you made with the prompt kit
+title: "scene: "
+labels: [scene]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Plate name
+      placeholder: Harbour Fog
+    validations:
+      required: true
+  - type: textarea
+    id: brief
+    attributes:
+      label: Brief
+      description: Subject, inks, technique, layers, motions — see prompts/README.md.
+    validations:
+      required: true
+  - type: input
+    id: ai
+    attributes:
+      label: AI used (if any)
+      placeholder: e.g. Claude, ChatGPT, Gemini, Llama 3.1 8B, none
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshot or clip
+      description: Drag a PNG, GIF or MP4 here.
+  - type: checkboxes
+    id: original
+    attributes:
+      label: Originality
+      options:
+        - label: This is original work — no existing characters, logos or copied artworks.
+          required: true

@@ -1,0 +1,21 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Woodcut Worlds",
+  "title": "The Lantern Turtle",
+  "prompt": {
+    "format": "Vertical 9:16 animated woodcut print",
+    "scene": "A colossal stone turtle rests in a still night lake like an island, with a striped lighthouse on its shell sweeping a slow beam across the sky. A lone hooded figure in a small canoe with a hanging lantern drifts in the foreground, and tall reeds frame the bottom corners.",
+    "drawing": "hand-carved woodcut and engraving. every surface is built from bold carved lines that follow the shape like wood grain, the sky is stippled with tiny dots, the water is horizontal carved lines with a broken reflection.",
+    "palette": "cream paper, burnt orange, rust and near-black ink",
+    "finish": "Flat inks, no gradients, subtle paper grain.",
+    "motion": "the beam rotates, water ripples, the lantern flickers, reeds sway, stars twinkle. calm, slow, seamless loop.",
+    "avoid": [
+      "3D render look",
+      "soft blur",
+      "photorealism",
+      "text",
+      "logos"
+    ]
+  }
+}

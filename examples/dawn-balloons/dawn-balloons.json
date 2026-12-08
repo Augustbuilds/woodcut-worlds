@@ -1,0 +1,21 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Woodcut Worlds",
+  "title": "Dawn Balloons",
+  "prompt": {
+    "format": "Vertical 9:16 animated linocut print at sunrise",
+    "scene": "Striped hot air balloons rise over stepped, terraced teal hills at different distances; a small pagoda sits on a far hill, a V of birds crosses the sky, clouds slide past, and a flowering branch in the top-right corner drops petals.",
+    "drawing": "hand-carved linocut. each hill is carved in lines that follow its ridge like rice terraces, the sun is concentric rings with radiating rays, the balloons have striped panels, clouds are flat carved shapes.",
+    "palette": "warm cream paper, coral, peach, teal and deep teal",
+    "finish": "Flat inks, no gradients, subtle paper grain.",
+    "motion": "balloons rising, sun rays turning slowly, clouds drifting, birds flapping, petals falling. bright, calm, seamless loop.",
+    "avoid": [
+      "3D render look",
+      "soft blur",
+      "photorealism",
+      "text",
+      "logos"
+    ]
+  }
+}

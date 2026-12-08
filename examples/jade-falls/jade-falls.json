@@ -1,0 +1,21 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Woodcut Worlds",
+  "title": "Jade Falls",
+  "prompt": {
+    "format": "Vertical 9:16 animated woodcut print",
+    "scene": "A jungle waterfall pours between tall cliffs at night under a full moon. A stag stands on a boulder watching, fireflies drift over the plunge pool, and large leaves frame the bottom corners.",
+    "drawing": "hand-carved woodcut. the cliffs are cross-hatched, the falling water is fine vertical carved lines with bright streaks running down, the mist is stippled dots, the pool is horizontal carved lines with expanding ripple rings.",
+    "palette": "pale mint paper, jade green, deep forest green, near-black ink and a lime glow for the fireflies",
+    "finish": "Flat inks, no gradients, subtle paper grain.",
+    "motion": "water falling, mist churning, fireflies blinking, leaves swaying, the stag's head moving gently. calm, slow, seamless loop.",
+    "avoid": [
+      "3D render look",
+      "soft blur",
+      "photorealism",
+      "text",
+      "logos"
+    ]
+  }
+}

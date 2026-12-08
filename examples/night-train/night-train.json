@@ -1,0 +1,21 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Woodcut Worlds",
+  "title": "Night Train",
+  "prompt": {
+    "format": "Vertical 9:16 animated woodcut print",
+    "scene": "A steam train with glowing gold windows crosses a tall arched stone viaduct over a desert canyon at night, smoke trailing behind it. A huge ringed planet hangs in a violet starry sky, saguaro cacti stand on a rocky ledge in the foreground, and a shooting star streaks past.",
+    "drawing": "hand-carved woodcut and engraving. rock surfaces are carved as horizontal strata lines, the planet is banded with curved engraved lines, its rings are fine concentric lines, the sky is stippled dots.",
+    "palette": "warm cream paper, gold, violet, deep plum and near-black ink",
+    "finish": "Flat inks, no gradients, subtle paper grain.",
+    "motion": "the train crosses from left to right, smoke rises, windows glow, stars twinkle. calm, slow, seamless loop.",
+    "avoid": [
+      "3D render look",
+      "soft blur",
+      "photorealism",
+      "text",
+      "logos"
+    ]
+  }
+}

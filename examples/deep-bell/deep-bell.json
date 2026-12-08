@@ -1,0 +1,21 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Woodcut Worlds",
+  "title": "The Deep Bell",
+  "prompt": {
+    "format": "Vertical 9:16 animated print of the deep ocean at night",
+    "scene": "A giant glowing jellyfish pulses in the upper middle, its long thread-thin tentacles and frilly arms drifting below. A lone diver lower left shines a headlamp up at it; bubbles rise, a school of small fish crosses near the surface, and kelp sways on the seabed.",
+    "drawing": "printmaking. the water is a halftone dot screen (light near the surface, dense dark dots in the deep) with slanted rays of light; the jellyfish is drawn in fine engraved lines with a glowing core.",
+    "palette": "ice-white paper, sky cyan, cobalt blue and navy ink",
+    "finish": "Flat inks, no gradients.",
+    "motion": "the jellyfish pulses like a heartbeat, tentacles wave, fins kick, bubbles rise, light rays sway. calm, slow, seamless loop.",
+    "avoid": [
+      "3D render look",
+      "soft blur",
+      "photorealism",
+      "text",
+      "logos"
+    ]
+  }
+}

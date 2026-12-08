@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Woodcut Worlds</title>
+<meta name="description" content="Five looping 9:16 woodcut-style scenes, carved live in WebGL2 shaders. Open source, MIT. By Innocrafted · Augustbuilds.">
+<meta name="theme-color" content="#0b0908">
+<!-- Optional, cookie-free visit counts (goatcounter.com). Put your GoatCounter code here, e.g. "woodcutworlds".
+     Empty = no analytics. Never loads on localhost or in render mode. -->
+<meta name="woodcut:goatcounter" content="">
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0908; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; color: #efe6d4; font: 500 13px/1.2 system-ui, sans-serif; }
+  canvas { display: block; box-shadow: 0 0 60px rgba(0, 0, 0, .6); touch-action: pan-y; }
+  body.render canvas { box-shadow: none; }
+  body.render #ui { display: none; }
+
+  #ui { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); display: flex; gap: 6px; align-items: center;
+        background: rgba(10, 8, 7, .74); padding: 6px 8px; border-radius: 999px; transition: opacity .4s; }
+  #ui.hide { opacity: 0; pointer-events: none; }
+  #ui > button { width: 44px; height: 44px; border: 0; border-radius: 50%; background: none; color: inherit; font-size: 22px; cursor: pointer; }
+  #ui button:focus-visible { outline: 2px solid #efe6d4; outline-offset: 2px; }
+  #label { min-width: 150px; text-align: center; }
+  #dots { display: flex; gap: 2px; justify-content: center; margin-top: 2px; }
+  #dots button { width: 16px; height: 16px; border: 0; padding: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+  #dots button::after { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #efe6d4; opacity: .3; }
+  #dots button[aria-current="true"]::after { opacity: 1; }
+
+  #ui .text { width: auto; padding: 0 16px; border-radius: 999px; font-size: 13px; background: #efe6d4; color: #1a120c; font-weight: 600; }
+
+  #sheet { position: fixed; inset: 0; display: flex; align-items: flex-end; justify-content: center; background: rgba(0, 0, 0, .55); }
+  #sheet[hidden] { display: none; }
+  #sheet .card { width: 100%; max-width: 480px; background: #17120f; border-radius: 16px 16px 0 0; padding: 18px 18px 22px; box-sizing: border-box; }
+  #sheet .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  #sheet h2 { margin: 0; font-size: 17px; }
+  #sheet .x { width: 44px; height: 44px; border: 0; background: none; color: inherit; font-size: 24px; cursor: pointer; }
+  #sheet p { margin: 6px 0 12px; color: #c9bda8; font-size: 14px; line-height: 1.45; }
+  #sheet textarea { width: 100%; box-sizing: border-box; min-height: 190px; resize: vertical; padding: 12px; border: 1px solid #3a2f28; border-radius: 8px;
+                    background: #0d0a08; color: #efe6d4; font: 14px/1.5 system-ui, sans-serif; }
+  #sheet .row { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; margin-top: 12px; }
+  #copy { min-height: 44px; padding: 0 20px; border: 0; border-radius: 8px; background: #efe6d4; color: #1a120c; font: 600 15px system-ui, sans-serif; cursor: pointer; }
+  #sheet a { color: #efe6d4; font-size: 13px; }
+  #sheet button:focus-visible, #sheet a:focus-visible, #sheet textarea:focus-visible { outline: 2px solid #efe6d4; outline-offset: 2px; }
+  body.render #sheet { display: none; }
+
+  #error { position: fixed; inset: auto 16px 16px; max-height: 50vh; overflow: auto; margin: 0; padding: 14px 16px;
+           background: #2a0f0b; color: #ffd9cc; border-radius: 8px; font: 12px/1.5 ui-monospace, monospace; white-space: pre-wrap; }
+  @media (prefers-reduced-motion: reduce) { #ui { transition: none; } }
+</style>
+</head>
+<body>
+<canvas aria-label="Animated woodcut scene"></canvas>
+
+<nav id="ui" aria-label="Scenes">
+  <button id="prev" type="button" aria-label="Previous scene">‹</button>
+  <div><div id="label" aria-live="polite"></div><div id="dots"></div></div>
+  <button id="next" type="button" aria-label="Next scene">›</button>
+  <button id="prompt" type="button" class="text">Prompt</button>
+</nav>
+
+<div id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+  <div class="card">
+    <div class="head"><h2 id="sheet-title"></h2><button class="x" id="sheet-close" type="button" aria-label="Close">×</button></div>
+    <p>Copy this into any AI image or video tool — ChatGPT, Gemini, Midjourney, Sora, Veo, Runway, Kling. Change the subject and the colours to make it yours.</p>
+    <textarea id="sheet-text" readonly aria-label="Style prompt"></textarea>
+    <div class="row">
+      <button id="copy" type="button">Copy prompt</button>
+      <a href="https://github.com/Augustian24/woodcutcrafted/blob/main/prompts/README.md" target="_blank" rel="noopener">Want the live, code-built version? →</a>
+    </div>
+  </div>
+</div>
+<pre id="error" hidden></pre>
+
+<!-- woodcut:engine -->
+<script type="module" src="src/engine.js"></script>
+<script>
+  // Opened by double-click? Browsers block modules on file://, so say what to do instead.
+  if (location.protocol === 'file:' && !globalThis.__WOODCUT__) {
+    const box = document.getElementById('error');
+    box.textContent = 'Browsers block shader files on file://.\nRun "npm run dev", or open dist/index.html after "npm run build".';
+    box.hidden = false;
+  }
+</script>
+</body>
+</html>
