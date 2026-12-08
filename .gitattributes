@@ -1,6 +1,0 @@
-* text=auto eol=lf
-*.glsl linguist-language=GLSL
-*.png binary
-*.webp binary
-*.gif binary
-*.mp4 binary

@@ -1,17 +1,31 @@
 {
-  "name": "woodcutcrafted",
+  "name": "woodcut-worlds-engine",
   "version": "1.1.0",
   "description": "Looping 9:16 woodcut-style animations carved live in WebGL2 shaders — plus a prompt kit to make your own with any AI.",
   "type": "module",
   "license": "MIT",
   "author": "Sourabh — Innocrafted · Augustbuilds (https://x.com/Augustbuilds)",
-  "homepage": "https://augustian24.github.io/woodcutcrafted/",
+  "homepage": "https://codes.innocrafted.com/play/woodcut-worlds/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Augustian24/woodcutcrafted.git"
+    "url": "git+https://github.com/Augustian24/innocrafted-codes.git",
+    "directory": "skills/woodcut-worlds/engine"
   },
-  "keywords": ["webgl2", "glsl", "shader", "generative-art", "woodcut", "linocut", "engraving", "creative-coding", "ai-art", "vertical-video"],
-  "engines": { "node": ">=18" },
+  "keywords": [
+    "webgl2",
+    "glsl",
+    "shader",
+    "generative-art",
+    "woodcut",
+    "linocut",
+    "engraving",
+    "creative-coding",
+    "ai-art",
+    "vertical-video"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "dev": "node tools/serve.mjs",
     "build": "node tools/build.mjs",

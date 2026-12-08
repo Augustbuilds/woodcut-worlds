@@ -9,6 +9,6 @@ Carve every tone. Choose three to six inks: one paper, one ink and one to four c
 
 Give the frame one hero in the middle third, a horizon or waterline in the lower half, framing shapes in the bottom corners and something small and alive for scale. Let one light source tell the story: the lines thin out near it and its reflection breaks across the water. Keep every motion calm. For a seamless loop, each movement repeats a whole number of times in 12 seconds, and anything that travels leaves the frame before it wraps.
 
-To build the live, code-carved version, give your coding assistant [prompts/system-prompt.md](prompts/system-prompt.md) and [src/common.glsl](src/common.glsl), then a brief like those in [prompts/examples](prompts/examples).
+To build the live, code-carved version, give your coding assistant [prompts/system-prompt.md](engine/prompts/system-prompt.md) and [src/common.glsl](engine/src/common.glsl), then a brief like those in [prompts/examples](engine/prompts/examples).
 
 Deliver each scene prompt as branded JSON with brand, author, flavour, title and prompt fields. Keep the flavour set to "Woodcut Worlds" and give each new example its own title. See [The Deep Bell](examples/deep-bell/deep-bell.json) for the drawing, palette and motion fields.

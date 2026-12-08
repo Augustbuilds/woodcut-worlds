@@ -2,7 +2,7 @@
 
 Paste one of these into the AI tool you already use — **ChatGPT, Gemini, Midjourney, Sora,
 Veo, Runway, Kling, Leonardo, Ideogram** — to get the woodcut look on your own subject.
-On the [live gallery](https://augustian24.github.io/woodcutcrafted/) every scene has a
+On the [live gallery](https://codes.innocrafted.com/play/woodcut-worlds/) every scene has a
 **Prompt** button that copies these for you.
 
 > These tools draw their own version of the look, so the result won't be identical or loop

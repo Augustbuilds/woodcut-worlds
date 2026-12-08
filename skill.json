@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schema/skill.schema.json",
+  "id": "woodcut-worlds",
+  "title": "Woodcut Worlds",
+  "status": "published",
+  "group": "Prints",
+  "category": "Printmaking",
+  "medium": "WebGL2 · GLSL",
+  "description": "Five animated prints made with shaders, from a lighthouse on a turtle’s back to balloons over terraced hills.",
+  "aspect": [
+    540,
+    960
+  ],
+  "cover": {
+    "example": "deep-bell",
+    "focus": "50% 29%"
+  },
+  "play": "engine",
+  "examples": [
+    {
+      "id": "lantern-turtle",
+      "note": "A lighthouse stands on the back of a stone turtle. Its beam passes over a canoe in the reeds."
+    },
+    {
+      "id": "jade-falls",
+      "note": "A stag watches the waterfall from a boulder. Fireflies blink above the pool."
+    },
+    {
+      "id": "deep-bell",
+      "note": "A diver’s headlamp catches the tentacles of a giant jellyfish. A school of fish passes overhead."
+    },
+    {
+      "id": "night-train",
+      "note": "A steam train crosses a stone viaduct. Above the lit windows, a shooting star slips past a ringed planet."
+    },
+    {
+      "id": "dawn-balloons",
+      "note": "Balloons rise over terraced hills as petals fall from a flowering branch."
+    }
+  ]
+}
