@@ -18,23 +18,28 @@
   "examples": [
     {
       "id": "lantern-turtle",
-      "note": "A lighthouse stands on the back of a stone turtle. Its beam passes over a canoe in the reeds."
+      "note": "A lighthouse stands on the back of a stone turtle. Its beam passes over a canoe in the reeds.",
+      "play": "#lantern-turtle"
     },
     {
       "id": "jade-falls",
-      "note": "A stag watches the waterfall from a boulder. Fireflies blink above the pool."
+      "note": "A stag watches the waterfall from a boulder. Fireflies blink above the pool.",
+      "play": "#jade-falls"
     },
     {
       "id": "deep-bell",
-      "note": "A diver’s headlamp catches the tentacles of a giant jellyfish. A school of fish passes overhead."
+      "note": "A diver’s headlamp catches the tentacles of a giant jellyfish. A school of fish passes overhead.",
+      "play": "#deep-bell"
     },
     {
       "id": "night-train",
-      "note": "A steam train crosses a stone viaduct. Above the lit windows, a shooting star slips past a ringed planet."
+      "note": "A steam train crosses a stone viaduct. Above the lit windows, a shooting star slips past a ringed planet.",
+      "play": "#night-train"
     },
     {
       "id": "dawn-balloons",
-      "note": "Balloons rise over terraced hills as petals fall from a flowering branch."
+      "note": "Balloons rise over terraced hills as petals fall from a flowering branch.",
+      "play": "#dawn-balloons"
     }
   ]
 }
