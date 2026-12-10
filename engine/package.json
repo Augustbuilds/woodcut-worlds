@@ -8,8 +8,8 @@
   "homepage": "https://codes.innocrafted.com/play/woodcut-worlds/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Augustian24/innocrafted-codes.git",
-    "directory": "skills/woodcut-worlds/engine"
+    "url": "git+https://github.com/Augustian24/woodcut-worlds.git",
+    "directory": "engine"
   },
   "keywords": [
     "webgl2",
@@ -24,7 +24,7 @@
     "vertical-video"
   ],
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   },
   "scripts": {
     "dev": "node tools/serve.mjs",

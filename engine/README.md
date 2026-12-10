@@ -12,8 +12,7 @@
   <a href="../LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-e8692b"></a>
   <img alt="WebGL2" src="https://img.shields.io/badge/WebGL2-GLSL%20ES%203.00-2154a8">
   <img alt="Zero runtime dependencies" src="https://img.shields.io/badge/runtime%20deps-0-5cb270">
-  <a href="https://github.com/Augustian24/innocrafted-codes/actions/workflows/check.yml"><img alt="CI" src="https://github.com/Augustian24/innocrafted-codes/actions/workflows/check.yml/badge.svg"></a>
-  <a href="../../../CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-7345a8"></a>
+  <a href="../README.md#contribute"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-7345a8"></a>
 </p>
 
 <p align="center">
@@ -52,7 +51,7 @@ Click any plate to see the brief that describes it.
 
 ## Use the skill
 
-Woodcut Worlds is an innocrafted codes design skill. Its [SKILL.md](../SKILL.md) and example prompts live one level up, in [skills/woodcut-worlds](../README.md).
+Woodcut Worlds is a design by innocrafted codes. Its [SKILL.md](../SKILL.md) and example prompts are at the [top of this repository](../README.md).
 
 ## What you can use it for
 
@@ -84,8 +83,8 @@ fill-in-the-blanks version, are in [**prompts/style-prompts.md**](prompts/style-
 ## Quick start
 
 ```bash
-git clone https://github.com/Augustian24/innocrafted-codes.git
-cd innocrafted-codes/skills/woodcut-worlds/engine
+git clone https://github.com/Augustian24/woodcut-worlds.git
+cd woodcut-worlds/engine
 npm install
 npm run dev          # → http://localhost:5173
 ```
@@ -195,13 +194,13 @@ motion is an integer multiple of one 12-second cycle.
 
 New plates are the best contribution. Start from [`scenes/_template.glsl`](scenes/_template.glsl)
 or the [prompt kit](prompts/README.md), run `npm run check`, and open a PR — the
-[contributing guide](../../../CONTRIBUTING.md) has the plate checklist. AI-assisted work is welcome;
+[contributing notes](../README.md#contribute) has the plate checklist. AI-assisted work is welcome;
 just name the model in your PR.
 
 ## Made something with it?
 
 Seeing what people build is the best part. Share it in
-[**Show and tell**](https://github.com/Augustian24/innocrafted-codes/discussions/categories/show-and-tell)
+[**Show and tell**](https://github.com/Augustian24/woodcut-worlds/issues)
 or tag [**@Augustbuilds**](https://x.com/Augustbuilds) on X. The best ones get featured here.
 If it's in a paper or talk, GitHub's **Cite this repository** button has the details.
 
