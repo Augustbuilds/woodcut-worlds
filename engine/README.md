@@ -83,7 +83,7 @@ fill-in-the-blanks version, are in [**prompts/style-prompts.md**](prompts/style-
 ## Quick start
 
 ```bash
-git clone https://github.com/Augustian24/woodcut-worlds.git
+git clone https://github.com/Augustbuilds/woodcut-worlds.git
 cd woodcut-worlds/engine
 npm install
 npm run dev          # → http://localhost:5173
@@ -200,13 +200,13 @@ just name the model in your PR.
 ## Made something with it?
 
 Seeing what people build is the best part. Share it in
-[**Show and tell**](https://github.com/Augustian24/woodcut-worlds/issues)
+[**Show and tell**](https://github.com/Augustbuilds/woodcut-worlds/issues)
 or tag [**@Augustbuilds**](https://x.com/Augustbuilds) on X. The best ones get featured here.
 If it's in a paper or talk, GitHub's **Cite this repository** button has the details.
 
 ## Credits
 
-Made by **Sourabh** — [Innocrafted](https://github.com/Augustian24) ·
+Made by **Sourabh** — [Innocrafted](https://github.com/Augustbuilds) ·
 [@Augustbuilds](https://x.com/Augustbuilds).
 The five plates were written with **Claude Opus 5.5** (Anthropic) in conversation, directed
 and reviewed by Sourabh.

@@ -40,7 +40,7 @@ Looping 9:16 woodcut, linocut and halftone animations, carved live in WebGL2 sha
 | `#<plate>` in the URL | Open a plate directly, e.g. `#deep-bell` |
 | `npm run render -- <plate>` | Render a 1080 × 1920 MP4 (add `--size`, `--fps`, `--loops`, `--format`, `--still`) |
 
-To render any example to a video on your own machine, use [innocrafted-render](https://github.com/Augustian24/innocrafted-render): `node render.mjs ../woodcut-worlds --list`.
+To render any example to a video on your own machine, use [innocrafted-render](https://github.com/Augustbuilds/innocrafted-render): `node render.mjs ../woodcut-worlds --list`.
 
 ## Use the skill
 
